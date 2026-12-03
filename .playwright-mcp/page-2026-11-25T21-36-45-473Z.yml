@@ -1,0 +1,36 @@
+- generic [ref=f46e2]:
+  - banner [ref=f46e3]:
+    - link [ref=f46e4] [cursor=pointer]:
+      - /url: https://demoqa.com
+  - generic [ref=f46e8]:
+    - generic [ref=f46e11]:
+      - generic [ref=f46e12]: Elements
+      - generic [ref=f46e24]: Forms
+      - generic [ref=f46e37]: Alerts, Frame & Windows
+      - generic [ref=f46e49]: Widgets
+      - generic [ref=f46e62]: Interactions
+      - generic [ref=f46e74]:
+        - generic [ref=f46e75] [cursor=pointer]: Book Store Application
+        - list [ref=f46e87]:
+          - listitem [ref=f46e88] [cursor=pointer]:
+            - link "Login" [ref=f46e89]:
+              - /url: /login
+          - listitem [ref=f46e92] [cursor=pointer]:
+            - link "Book Store" [ref=f46e93]:
+              - /url: /books
+          - listitem [ref=f46e96] [cursor=pointer]:
+            - link "Profile" [ref=f46e97]:
+              - /url: /profile
+          - listitem [ref=f46e100] [cursor=pointer]:
+            - link "Book Store API" [ref=f46e101]:
+              - /url: /swagger
+    - generic [ref=f46e108]:
+      - text: Currently you are not logged into the Book Store application, please visit the
+      - link "login" [ref=f46e109] [cursor=pointer]:
+        - /url: /login
+      - text: page to enter or
+      - link "register" [ref=f46e110] [cursor=pointer]:
+        - /url: /register
+      - text: page to register yourself.
+  - contentinfo [ref=f46e117]:
+    - generic [ref=f46e118]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

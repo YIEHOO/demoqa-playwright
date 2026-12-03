@@ -1,0 +1,47 @@
+- generic [ref=f32e2]:
+  - banner [ref=f32e3]:
+    - link [ref=f32e4] [cursor=pointer]:
+      - /url: https://demoqa.com
+  - generic [ref=f32e8]:
+    - generic [ref=f32e11]:
+      - generic [ref=f32e12]: Elements
+      - generic [ref=f32e24]: Forms
+      - generic [ref=f32e37]: Alerts, Frame & Windows
+      - generic [ref=f32e49]: Widgets
+      - generic [ref=f32e62]: Interactions
+      - generic [ref=f32e74]:
+        - generic [ref=f32e75] [cursor=pointer]: Book Store Application
+        - list [ref=f32e87]:
+          - listitem [ref=f32e88] [cursor=pointer]:
+            - link "Login" [ref=f32e89]:
+              - /url: /login
+          - listitem [ref=f32e92] [cursor=pointer]:
+            - link "Book Store" [ref=f32e93]:
+              - /url: /books
+          - listitem [ref=f32e96] [cursor=pointer]:
+            - link "Profile" [ref=f32e97]:
+              - /url: /profile
+          - listitem [ref=f32e100] [cursor=pointer]:
+            - link "Book Store API" [ref=f32e101]:
+              - /url: /swagger
+    - generic [ref=f32e105]:
+      - heading "Register" [level=1] [ref=f32e106]
+      - generic [ref=f32e107]:
+        - heading "Register to Book Store" [level=4] [ref=f32e109]
+        - generic [ref=f32e110]:
+          - generic [ref=f32e111]: "First Name :"
+          - textbox "First Name" [ref=f32e114]
+        - generic [ref=f32e115]:
+          - generic [ref=f32e116]: "Last Name :"
+          - textbox "Last Name" [ref=f32e119]
+        - generic [ref=f32e120]:
+          - generic [ref=f32e121]: "UserName :"
+          - textbox "UserName" [ref=f32e124]
+        - generic [ref=f32e125]:
+          - generic [ref=f32e126]: "Password :"
+          - textbox "Password" [ref=f32e129]
+        - generic [ref=f32e130]:
+          - button "Register" [ref=f32e132] [cursor=pointer]
+          - button "Back to Login" [ref=f32e134] [cursor=pointer]
+  - contentinfo [ref=f32e141]:
+    - generic [ref=f32e142]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

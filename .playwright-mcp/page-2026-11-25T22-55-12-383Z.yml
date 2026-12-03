@@ -1,0 +1,49 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: https://demoqa.com
+  - generic [ref=e8]:
+    - generic [ref=e11]:
+      - generic [ref=e12]: Elements
+      - generic [ref=e24]: Forms
+      - generic [ref=e37]: Alerts, Frame & Windows
+      - generic [ref=e49]: Widgets
+      - generic [ref=e62]: Interactions
+      - generic [ref=e74]:
+        - generic [ref=e75] [cursor=pointer]: Book Store Application
+        - list [ref=e87]:
+          - listitem [ref=e88] [cursor=pointer]:
+            - link "Login" [ref=e89]:
+              - /url: /login
+          - listitem [ref=e92] [cursor=pointer]:
+            - link "Book Store" [ref=e93]:
+              - /url: /books
+          - listitem [ref=e96] [cursor=pointer]:
+            - link "Profile" [ref=e97]:
+              - /url: /profile
+          - listitem [ref=e100] [cursor=pointer]:
+            - link "Book Store API" [ref=e101]:
+              - /url: /swagger
+    - generic [ref=e104]:
+      - generic [ref=e105]: Loading...
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e112]:
+            - textbox "Type to search" [ref=e113]
+            - button [ref=e114] [cursor=pointer]
+          - button "Login" [ref=e118] [cursor=pointer]
+        - generic [ref=e119]:
+          - table [ref=e120]:
+            - rowgroup [ref=e121]:
+              - row [ref=e122]:
+                - columnheader "Image" [ref=e123]
+                - columnheader "Title" [ref=e125] [cursor=pointer]
+                - columnheader "Author" [ref=e127] [cursor=pointer]
+                - columnheader "Publisher" [ref=e129] [cursor=pointer]
+            - rowgroup
+          - generic [ref=e132]:
+            - button "Previous" [disabled]
+            - generic [ref=e133]: Page 1 of 0
+            - button "Next" [disabled]
+  - contentinfo [ref=e140]:
+    - generic [ref=e141]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.

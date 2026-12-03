@@ -1,0 +1,29 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link:
+      - /url: https://demoqa.com
+  - generic [ref=e6]:
+    - generic [ref=e9]:
+      - generic [ref=e10]: Elements
+      - generic [ref=e22]: Forms
+      - generic [ref=e35]: Alerts, Frame & Windows
+      - generic [ref=e47]: Widgets
+      - generic [ref=e60]: Interactions
+      - generic [ref=e72]:
+        - generic [ref=e73] [cursor=pointer]: Book Store Application
+        - list [ref=e85]:
+          - listitem [ref=e86] [cursor=pointer]:
+            - link "Login" [ref=e87]:
+              - /url: /login
+          - listitem [ref=e90] [cursor=pointer]:
+            - link "Book Store" [ref=e91]:
+              - /url: /books
+          - listitem [ref=e94] [cursor=pointer]:
+            - link "Profile" [ref=e95]:
+              - /url: /profile
+          - listitem [ref=e98] [cursor=pointer]:
+            - link "Book Store API" [ref=e99]:
+              - /url: /swagger
+    - generic [ref=e102]: Loading...
+  - contentinfo [ref=e113]:
+    - generic [ref=e114]: © 2013-2026 TOOLSQA.COM | ALL RIGHTS RESERVED.
